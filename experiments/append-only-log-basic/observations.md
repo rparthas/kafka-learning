@@ -1,0 +1,5 @@
+# Observations
+
+| Date | Result | Notes |
+|------|--------|-------|
+|      |        |       |

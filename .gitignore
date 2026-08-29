@@ -1,0 +1,12 @@
+.gradle/
+build/
+out/
+data/
+*.iml
+.idea/
+.DS_Store
+*.log
+*.class
+
+# Experiment artifacts
+experiments/**/tmp/
